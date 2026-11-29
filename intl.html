@@ -3,35 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AFC · FIFA 자료실 · K-League CLAP</title>
-<meta name="description" content="AFC·FIFA 공문(Circular), 규정 원문과 국문 번역, 대회 안내">
+<title>AFC &amp; FIFA · K-League CLAP</title>
+<meta name="description" content="AFC·FIFA 공문, 대회 규정·매뉴얼과 조항 검색">
 <link rel="preload" href="assets/fonts/Pretendard-Regular.subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=18">
+<link rel="stylesheet" href="assets/style.css?v=19">
 </head>
-<body data-page="intl">
+<body data-page="home">
 <a class="sr-only" href="#main">본문 바로가기</a>
 <div class="updated-bar"><div class="wrap"><span>최종 업데이트: <strong data-updated>-</strong></span></div></div>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="클럽 업무 통합 플랫폼 처음 화면"><img class="logo-img" src="assets/img/kleague-logo-horizontal-white.png" alt="K LEAGUE" width="127" height="34"><span class="logo-sub">AFC · FIFA</span></a>
+    <a class="logo" href="index.html" aria-label="K-League CLAP 처음 화면"><img class="logo-img" src="assets/img/kleague-logo-horizontal-white.png" alt="K LEAGUE" width="127" height="34"><span class="logo-sub">AFC &amp; FIFA</span></a>
     <nav class="nav" aria-label="주 메뉴">
-      <a href="index.html">처음 화면</a>
-      <a href="intl.html" data-nav="intl">자료실</a>
+      <a href="intl.html" data-nav="home">홈</a>
+      <a href="afc.html" data-nav="afc">AFC</a>
+      <a href="fifa.html" data-nav="fifa">FIFA</a>
       <a href="search.html" data-nav="search">검색</a>
-      <a href="ask.html" data-nav="ask">Ask CLAP</a>
     </nav>
   </div>
 </header>
-<section class="page-head"><div class="wrap"><p class="eyebrow">AFC &amp; FIFA · INTERNATIONAL</p><h1>AFC · FIFA 공지 및 규정</h1><p>AFC·FIFA 공문(Circular)과 대회 규정·매뉴얼을 모았습니다.</p></div></section>
+<section class="portal-hero lic-hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="portal-hero-text">
+      <h1 id="hero-title" class="clap-mark" aria-label="K-League CLAP"><span class="clap-k">K-League</span> <span class="clap-word">CLAP</span></h1>
+      <p class="clap-full" aria-label="Club Licensing Administration Platform">CLUB LICENSING ADMINISTRATION PLATFORM</p>
+      <p class="portal-sub">AFC &amp; FIFA</p>
+    </div>
+    <img class="portal-hero-logo" src="assets/img/kleague-logo-vertical-white.png" alt="K LEAGUE" width="104" height="132">
+  </div>
+</section>
+
 <main id="main">
   <div class="wrap">
-    <nav class="tool-cards" aria-label="찾기 도구">
-      <a class="tool-card" href="ask.html"><span class="eyebrow">ASK CLAP</span><strong>Ask CLAP</strong><span class="desc">말하듯 물어보면 규정·매뉴얼에서 근거를 찾아 드려요</span></a>
-      <a class="tool-card" href="search.html"><span class="eyebrow">SEARCH</span><strong>조항 검색</strong><span class="desc">낱말로 규정·매뉴얼 본문 조항 찾기</span></a>
+    <nav class="big-buttons big-buttons-lg" aria-label="주요 메뉴">
+      <a class="big-btn" href="afc.html">
+        <span class="eyebrow">Asian Football Confederation</span>
+        <strong>AFC</strong>
+        <span class="desc">공지(Circular)와 대회 규정·매뉴얼</span>
+        <span class="go">바로가기 →</span>
+      </a>
+      <a class="big-btn" href="fifa.html">
+        <span class="eyebrow">FIFA</span>
+        <strong>FIFA</strong>
+        <span class="desc">공지(Circular)와 규정·가이드</span>
+        <span class="go">바로가기 →</span>
+      </a>
+      <a class="big-btn" href="search.html">
+        <span class="eyebrow">Search</span>
+        <strong>검색</strong>
+        <span class="desc">낱말이나 질문으로 규정·매뉴얼 조항 찾기</span>
+        <span class="go">바로가기 →</span>
+      </a>
     </nav>
-    <div id="intl-list"><p class="muted">불러오는 중…</p></div>
+
+    <section class="zone" aria-labelledby="recent-title" style="margin-top:32px">
+      <div class="zone-head"><span class="zone-no">1</span><h2 id="recent-title">최근 등록 자료</h2></div>
+      <div class="zone-body" id="intl-recent"><p class="muted">불러오는 중…</p></div>
+    </section>
   </div>
 </main>
 <footer class="site-footer">
@@ -42,7 +72,7 @@
   </div>
 </footer>
 <script src="assets/common.js"></script>
-<script src="assets/intl.js?v=17"></script>
+<script src="assets/intl.js?v=19"></script>
 <script src="assets/admin-gate.js?v=3"></script>
 </body>
 </html>
