@@ -9,7 +9,7 @@
 <link rel="preload" href="assets/fonts/Pretendard-Regular.subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=19">
+<link rel="stylesheet" href="assets/style.css?v=20">
 </head>
 <body data-page="admin" class="admin-locked">
 <a class="sr-only" href="#main">본문 바로가기</a>
@@ -25,25 +25,66 @@
     </nav>
   </div>
 </header>
-<section class="page-head"><div class="wrap"><p class="eyebrow">ADMIN</p><h1>관리자 · 문의 답변과 Q&amp;A 편집</h1></div></section>
+<section class="page-head"><div class="wrap"><p class="eyebrow">ADMIN</p><h1>관리자</h1></div></section>
 <main id="main">
   <div class="wrap">
-<div class="notice-box small" style="margin-bottom:24px">
-      <strong>이 화면에서 고친 내용은 아직 사이트에 반영되지 않습니다.</strong><br>
+<div class="key-bar">
+      <label for="admin-key"><strong>관리자 키</strong></label>
+      <input type="password" id="admin-key" placeholder="관리자 키(ADMIN_KEY) 입력" autocomplete="current-password">
+      <span class="small muted">구단 문의함과 AFC &amp; FIFA 자료 관리에 함께 쓰입니다. 이 브라우저에만 기억됩니다.</span>
+    </div>
+
+    <section class="zone" id="docs" aria-labelledby="docs-title">
+      <div class="zone-head"><span class="zone-no">A</span><h2 id="docs-title">AFC &amp; FIFA 자료 관리</h2><span class="zone-sub">올리면 사이트에 바로 보입니다</span><span class="count" id="docs-count"></span></div>
+      <div class="zone-body">
+        <form class="doc-form" id="doc-form" novalidate>
+          <p class="doc-mode" id="doc-mode">새 자료 올리기</p>
+          <div class="ask-grid">
+            <label><span class="lab">구분 <span class="req">*</span></span>
+              <select id="doc-section">
+                <option value="afc-circular">AFC · 공지</option>
+                <option value="afc-rules">AFC · 규정 및 매뉴얼</option>
+                <option value="fifa-circular">FIFA · 공지</option>
+                <option value="fifa-rules">FIFA · 규정 및 매뉴얼</option>
+              </select></label>
+            <label class="span2" id="doc-file-wrap"><span class="lab">파일 <span class="req">*</span> <span class="hint">PDF·워드·한글·엑셀·파워포인트, 30MB까지</span></span>
+              <input type="file" id="doc-file" accept=".pdf,.doc,.docx,.hwp,.hwpx,.xls,.xlsx,.ppt,.pptx"></label>
+            <label><span class="lab">날짜 <span class="opt">(선택)</span></span><input type="date" id="doc-date"></label>
+            <label class="full"><span class="lab">원래 이름 <span class="req">*</span> <span class="hint">파일을 고르면 파일 이름이 자동으로 들어갑니다. 원문 제목으로 고쳐 주세요.</span></span>
+              <input type="text" id="doc-title" maxlength="300" placeholder="예: AFC Champions League Elite Competition Regulations 2026/27"></label>
+            <label class="full"><span class="lab">한국어 이름 <span class="req">*</span> <span class="hint">사이트에서 원래 이름 바로 아래에 보입니다.</span></span>
+              <input type="text" id="doc-title-ko" maxlength="300" placeholder="예: 2026/27 AFC 챔피언스리그 엘리트 대회 규정"></label>
+            <label><span class="lab">공문 번호 <span class="opt">(선택)</span></span><input type="text" id="doc-no" maxlength="100" placeholder="예: Circular No. 045"></label>
+            <label class="span2 wide"><span class="lab">한 줄 설명 <span class="opt">(선택)</span></span><input type="text" id="doc-note" maxlength="500"></label>
+          </div>
+          <p class="small" id="doc-msg" aria-live="polite"></p>
+          <div class="actions" style="margin:6px 0 0">
+            <button type="submit" class="btn btn-primary" id="doc-submit">올리기</button>
+            <button type="button" class="btn" id="doc-cancel" hidden>수정 취소</button>
+          </div>
+        </form>
+        <div class="doc-list-head">
+          <strong>올린 자료</strong>
+          <button type="button" class="btn btn-sm" id="doc-reload">목록 새로고침</button>
+        </div>
+        <div id="doc-list"><p class="muted small">불러오는 중…</p></div>
+        <p class="small muted">순서는 구분별로 ↑ ↓ 버튼으로 바꿉니다. 사이트에는 이 순서대로 보입니다. 검색(조항 찾기)에 본문을 넣는 작업은 따로 요청해 주세요.</p>
+      </div>
+    </section>
+
+    <div class="notice-box small" style="margin:24px 0">
+      <strong>Q&amp;A 편집(①~③)은 이 화면에서 고쳐도 바로 사이트에 반영되지 않습니다.</strong><br>
       편집을 마친 뒤 ③에서 <strong>faq.json 저장</strong>을 누르고, 그 파일을 GitHub 저장소의 <code>data/faq.json</code>에 덮어써야 반영됩니다.
-      GitHub 저장소 수정 권한이 있는 관리자만 반영할 수 있으므로, 일반 사용자는 이 화면을 열어도 사이트의 Q&amp;A를 바꿀 수 없습니다.
     </div>
 
     <section class="zone" id="inbox" aria-labelledby="inbox-title">
       <div class="zone-head"><span class="zone-no">0</span><h2 id="inbox-title">구단 문의함</h2><span class="zone-sub">Q&amp;A '질문하기'로 들어온 문의</span><span class="count" id="inbox-count"></span></div>
       <div class="zone-body">
         <div class="key-row">
-          <label class="sr-only" for="admin-key">관리자 키</label>
-          <input type="password" id="admin-key" placeholder="관리자 키 입력" autocomplete="current-password">
           <button type="button" class="btn btn-primary btn-sm" id="inbox-load">문의 불러오기</button>
           <label class="small"><input type="checkbox" id="inbox-hide-done" checked> 처리 완료 숨기기</label>
         </div>
-        <p class="small muted" id="inbox-msg">관리자 키를 넣고 '문의 불러오기'를 누르세요. 키는 이 브라우저에만 기억됩니다.</p>
+        <p class="small muted" id="inbox-msg">위쪽에 관리자 키를 넣고 '문의 불러오기'를 누르세요.</p>
         <div id="inbox-list"></div>
       </div>
     </section>
@@ -128,6 +169,7 @@
 </footer>
 <script src="assets/admin-gate.js?v=3"></script>
 <script src="assets/common.js"></script>
-<script src="assets/admin.js?v=7"></script>
+<script src="assets/admin.js?v=20"></script>
+<script src="assets/admin-docs.js?v=20"></script>
 </body>
 </html>
