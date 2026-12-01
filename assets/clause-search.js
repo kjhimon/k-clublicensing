@@ -87,8 +87,8 @@ const ClauseSearch = (() => {
       <strong class="clause-title">${OJT.esc(a.no || '')}${a.title ? ` · ${highlight(a.title, ts)}` : ''}</strong>
       <p class="clause-text">${snippet(a.text, ts)}</p>
       <div class="actions" style="margin:4px 0 0">
-        ${href ? `<a class="btn btn-sm" href="${OJT.esc(href)}" target="_blank" rel="noopener">원문 보기${a.page ? ` · p.${a.page}` : ''} →</a>` : ''}
-        ${d.translation ? `<a class="btn btn-sm" href="${OJT.esc(d.translation)}" target="_blank" rel="noopener">국문 번역본</a>` : ''}
+        ${href ? `<a class="btn btn-sm" href="${OJT.esc(href)}" target="_blank" rel="noopener"${/\.hwpx?$/i.test(href) ? ' download' : ''}>${/\.hwpx?$/i.test(href) ? '한글 파일 내려받기' : `원문 보기${a.page ? ` · p.${a.page}` : ''}`} →</a>` : ''}
+        ${d.translation ? `<a class="btn btn-sm" href="${OJT.esc(d.translation)}" target="_blank" rel="noopener">국문 안내</a>` : ''}
       </div></li>`;
   }
 

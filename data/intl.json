@@ -35,13 +35,33 @@
       "desc": "국제축구연맹(FIFA)의 공문(Circular)과 안내",
       "items": [
         {
+          "id": "cms-inv",
+          "title": "Invitation to the FIFA Club Management Summit, Doha, 12 to 17 December 2026",
+          "title_ko": "FIFA 클럽 매니지먼트 서밋 2026 초청장 (카타르 도하, 12.12~12.17)",
+          "org": "FIFA",
+          "date": "2026-11-05",
+          "note": "클럽당 임원 1명, 협회당 최대 5개 구단, 11월 20일(금)까지 등록, 항공·숙박 자비 · 국문 안내: 연맹 공문 제-2026-0145",
+          "file": "docs/intl/fifa-club-management-summit-2026-invitation.pdf",
+          "translation": "docs/intl/kfl-club-management-summit-2026-notice-ko.pdf"
+        },
+        {
+          "id": "cms-agenda",
+          "title": "Agenda Overview – FIFA Club Management Summit – Doha 2026",
+          "title_ko": "FIFA 클럽 매니지먼트 서밋 2026 일정표",
+          "org": "FIFA",
+          "date": "2026-11-05",
+          "note": "12월 12~13일 선택 일정, 14~17일 공식 일정",
+          "file": "docs/intl/fifa-club-management-summit-2026-agenda.pdf"
+        },
+        {
           "title": "FIFA Circular no. 1965 – FIFA World Cup 2026™ Club Benefits Programme",
           "title_ko": "FIFA 회람 제1965호 – 2026 FIFA 북중미 월드컵 클럽 보상금 프로그램",
           "org": "FIFA",
           "date": "2026-06-05",
           "no": "Circular no. 1965",
-          "note": "클럽 보상금(총 미화 3.55억 달러) 분배 원칙, 구단 등록 절차와 일정 안내",
-          "file": "docs/intl/fifa-circular-1965-club-benefits-programme.pdf"
+          "note": "클럽 보상금(총 미화 3.55억 달러) 분배 원칙, 구단 등록 절차와 일정 안내 · 국문 안내(한글 파일)의 기한은 회람 제1972호로 연장됨",
+          "file": "docs/intl/fifa-circular-1965-club-benefits-programme.pdf",
+          "translation": "docs/intl/kfl-cbp-notice-ko.hwpx"
         },
         {
           "title": "FIFA Circular no. 1972 – FIFA World Cup 2026™ Club Benefits Programme – extension of club registration and review period",
@@ -60,7 +80,16 @@
       "title": "규정 및 매뉴얼",
       "en": "Regulations & Manuals",
       "desc": "FIFA 규정·가이드 원문과 국문 번역(참고용)",
-      "items": []
+      "items": [
+        {
+          "id": "cbp-webinar",
+          "title": "How to join the webinar – Informative Session for Clubs, FIFA World Cup 2026™ Club Benefits Programme",
+          "title_ko": "2026 FIFA 북중미 월드컵 클럽 보상금 프로그램 구단 설명회(웨비나) 참여 안내",
+          "org": "FIFA",
+          "note": "Zoom 접속 방법, 이름 입력 형식(이름, 직책, 구단), 통역 언어 선택 방법",
+          "file": "docs/intl/fifa-cbp-webinar-guide.pdf"
+        }
+      ]
     }
   ]
 }

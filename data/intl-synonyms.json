@@ -409,6 +409,44 @@
     ],
     "이메일": [
       "email"
+    ],
+    "서밋": [
+      "summit",
+      "써밋"
+    ],
+    "써밋": [
+      "summit",
+      "서밋"
+    ],
+    "매니지먼트": [
+      "management"
+    ],
+    "초청": [
+      "invitation"
+    ],
+    "초청장": [
+      "invitation"
+    ],
+    "비용": [
+      "cost",
+      "expense",
+      "own expense"
+    ],
+    "항공": [
+      "travel"
+    ],
+    "숙박": [
+      "accommodation",
+      "hotel"
+    ],
+    "참가신청": [
+      "registration",
+      "register"
+    ],
+    "신청": [
+      "registration",
+      "register",
+      "application"
     ]
   },
   "stop": [

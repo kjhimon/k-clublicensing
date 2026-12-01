@@ -19,7 +19,7 @@
       <div class="actions" style="margin:6px 0 0">
         ${it.file ? `<a class="btn btn-sm btn-primary" href="${esc(it.file)}" target="_blank" rel="noopener">원문 열기</a>` : ''}
         ${it.url ? `<a class="btn btn-sm ${it.remote ? 'btn-primary' : ''}" href="${esc(it.url)}" target="_blank" rel="noopener">${it.remote ? '원문 열기' : '원문 사이트 →'}</a>` : ''}
-        ${it.translation ? `<a class="btn btn-sm" href="${esc(it.translation)}" target="_blank" rel="noopener">국문 안내·번역</a>` : ''}
+        ${it.translation ? `<a class="btn btn-sm" href="${esc(it.translation)}" target="_blank" rel="noopener"${/\.hwpx?$/i.test(it.translation) ? ' download' : ''}>국문 안내${/\.hwpx?$/i.test(it.translation) ? ' (한글 파일)' : ''}</a>` : ''}
       </div></li>`;
   const itemsOf = sec => (remote || []).filter(x => x.section === sec.id).sort((a, b) => a.order - b.order).map(x => ({ ...x, remote: true })).concat(local[sec.id] || []);
 
