@@ -319,6 +319,96 @@
     "공문": [
       "circular",
       "letter"
+    ],
+    "보상금": [
+      "club benefits",
+      "benefit",
+      "compensation"
+    ],
+    "클럽보상금": [
+      "club benefits programme"
+    ],
+    "차출": [
+      "release",
+      "released",
+      "release of players"
+    ],
+    "대표팀": [
+      "national team"
+    ],
+    "예선": [
+      "qualifiers",
+      "preliminary competition",
+      "qualifying"
+    ],
+    "본선": [
+      "final competition"
+    ],
+    "월드컵": [
+      "world cup"
+    ],
+    "기한": [
+      "deadline"
+    ],
+    "연장": [
+      "extended",
+      "extension"
+    ],
+    "지급": [
+      "payment",
+      "paid",
+      "distributed"
+    ],
+    "금액": [
+      "amount",
+      "usd"
+    ],
+    "이적": [
+      "transfer"
+    ],
+    "임대": [
+      "loan"
+    ],
+    "계약만료": [
+      "contract expiration",
+      "expires"
+    ],
+    "자유계약": [
+      "free agent"
+    ],
+    "대체선수": [
+      "replacement player"
+    ],
+    "교체선수": [
+      "replacement player",
+      "substitutes"
+    ],
+    "설명회": [
+      "webinar",
+      "information session"
+    ],
+    "웨비나": [
+      "webinar"
+    ],
+    "통역": [
+      "interpretation"
+    ],
+    "협회": [
+      "member association"
+    ],
+    "검토": [
+      "review"
+    ],
+    "세금": [
+      "taxes",
+      "tax"
+    ],
+    "TMS": [
+      "tms",
+      "transfer matching system"
+    ],
+    "이메일": [
+      "email"
     ]
   },
   "stop": [

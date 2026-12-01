@@ -1,9 +1,134 @@
 {
-  "_설명": "검색·Ask CLAP이 찾아보는 규정·매뉴얼 본문. 자료를 올리면 조항(또는 문단) 단위로 articles에 넣습니다. docs의 id와 articles의 doc가 같아야 합니다. page는 PDF 쪽수(바로 열기용).",
-  "_예시": {
-    "docs": [{ "id": "acl-reg-2026", "title": "AFC Champions League Elite Competition Regulations 2026/27", "org": "AFC", "file": "docs/intl/acl-elite-regulations.pdf", "url": "", "lang": "en", "translation": "" }],
-    "articles": [{ "doc": "acl-reg-2026", "no": "Article 25.1", "title": "Ball kids", "page": 31, "text": "조항 본문을 원문 그대로 붙여 넣습니다." }]
+ "_설명": "검색·Ask CLAP이 찾아보는 규정·매뉴얼 본문. 자료를 올리면 조항(또는 문단) 단위로 articles에 넣습니다. docs의 id와 articles의 doc가 같아야 합니다. page는 PDF 쪽수(바로 열기용).",
+ "_예시": {
+  "docs": [
+   {
+    "id": "acl-reg-2026",
+    "title": "AFC Champions League Elite Competition Regulations 2026/27",
+    "org": "AFC",
+    "file": "docs/intl/acl-elite-regulations.pdf",
+    "url": "",
+    "lang": "en",
+    "translation": ""
+   }
+  ],
+  "articles": [
+   {
+    "doc": "acl-reg-2026",
+    "no": "Article 25.1",
+    "title": "Ball kids",
+    "page": 31,
+    "text": "조항 본문을 원문 그대로 붙여 넣습니다."
+   }
+  ]
+ },
+ "docs": [
+  {
+   "id": "fifa-circ-1965",
+   "title": "FIFA Circular no. 1965 – FIFA World Cup 2026™ Club Benefits Programme",
+   "title_ko": "FIFA 회람 제1965호 – 2026 FIFA 북중미 월드컵 클럽 보상금 프로그램",
+   "org": "FIFA",
+   "file": "docs/intl/fifa-circular-1965-club-benefits-programme.pdf"
+  }
+ ],
+ "articles": [
+  {
+   "doc": "fifa-circ-1965",
+   "no": "서문",
+   "title": "Introduction",
+   "page": 1,
+   "text": "Circular no. 1965 Zurich, 5 June 2026 FIFA World Cup 2026 ™Club Benefits Programme Dear Sir or Madam, Ahead of the FIFA World Cup 2026 ™, FIFA is pleased to provide you with further details on the new distribution principles for the FIFA World Cup 2026 Club Benefits Programme, (hereinafter, the “Programme”), which for the first time ever will include contributions for players who participated in the qualifying pathways for the tournament, together with the financial breakdown of how amounts will be allocated and information regarding the registration process for the clubs in question. In line with the renewed Memorandum of Understanding between FIFA and European Football Clubs (EFC) 1, the FIFA Council approved the new distribution principles at its meeting on 5 March 2025, deciding that the USD 355 million allocated to the Programme, which represents an increase of 70% compared to the 2022 edition, would be divided into two separate funds as follows: • USD 100 million is reserved for clubs that released players for the FIFA World Cup 2026 preliminary competition (hereinafter “FIFA World Cup 2026 Qualifiers”), and will be distributed on a “per player, per match” basis • USD 250 million is reserved for clubs that will release players for the FIFA World Cup 2026 final competition, and will be distributed on a “per player, per day” basis The remaining USD 5 million will, following the deduction of administrative costs related to the"
   },
-  "docs": [],
-  "articles": []
+  {
+   "doc": "fifa-circ-1965",
+   "no": "서문",
+   "title": "Introduction",
+   "page": 1,
+   "text": "implementation of the Programme, be allocated to the benefit of club football based on an agreement between FIFA and EFC. The new system and distribution model are intended to be more inclusive and solidarity-driven by increasing the number of clubs that benefit from the Programme. The breakdown below provide s greater transparency regarding the payments that clubs can expect Formerly known as ECA"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "서문",
+   "title": "Introduction",
+   "page": 2,
+   "text": "to receive for releasing players for the FIFA World Cup 2026 Qualifiers and/or the final competition."
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "1.a",
+   "title": "a. FIFA World Cup 2026 Qualifiers – USD 100 million",
+   "page": 2,
+   "text": "For the first time, the Programme will be applicable to all matches played in the FIFA World Cup 2026 Qualifiers, with the benefits associated with the release of players to their national teams calculated on a “per player, per match” basis. The clubs eligible to benefit are those with which the respective players were registered on the date the FIFA World Cup 2026 qualifying match took place. With a total of USD 100 million allocated, the following criteria will be applied in order to calculate the benefits per match for eligible clubs: i. Only players on the start list (11 players and a maximum of 12 substitutes) will be taken into consideration ii. No benefits can be allocated in respect of players without a club The anticipated benefits per match will be: USD 100 million 905 matches x 2 teams x 23 players + (10 friendly matches x 3 host countries x 23 players) = USD 2,362 per player, per match"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "1.b",
+   "title": "b. FIFA World Cup 2026 final competition – USD 250 million",
+   "page": 2,
+   "text": "A total of USD 250 million will be distributed among the clubs releasing players for the FIFA World Cup 2026 final competition set to take place from 11June to 19 July 2026. The amount from which an eligible club will be entitled to benefit will be calculated based on: I. the number of players released to the final squad of a national team that has qualified for the FIFA World Cup 2026 final competition; and"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "1.b",
+   "title": "b. FIFA World Cup 2026 final competition – USD 250 million",
+   "page": 3,
+   "text": "II. the number of days that each released player was at the final competition, starting from the day of the player’s release for the final competition and finishing on the day after their national team’s last match in the final competition. The minimum anticipated benefit per player, per day will be ~ USD 5,000. The exact per-day amounts for each eligible club will be calculated after the completion of the final competition, based on the actual participation of players. Only clubs with which the players concerned were registered during the relevant release period are eligible to benefit. In principle, and subject to the provisions below, only one club will be eligible to benefit from the participation of any given player in the FIFA World Cup 2026 final competition, and no benefits will be allocated in respect of players without a club. For the avoidance of doubt, the following provisions will also apply: • Replacement players: Any replacement player on the final release list in accordance with the Regulations for the FIFA World Cup 2026 will also be included in the Programme, in addition to the player who was replaced. The club(s) of both the replacement player and the player initially named on the final release list will be eligible to participate in the Programme. • Transfers or loans during the FIFA World Cup 2026 final competition: If a player registers with a new club during the release period, the benefits associated with that player will be"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "1.b",
+   "title": "b. FIFA World Cup 2026 final competition – USD 250 million",
+   "page": 3,
+   "text": "divided pro rata between the former club and the new club. based on their respective registration dates. • If the contract of a player participating in the FIFA World Cup 2026 final competition expires during the actual period of release, and the player thereby becomes a free agent, the former club will be eligible to participate in the Programme until the date of the contract expiration."
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "2.a",
+   "title": "a. Registration through a dedicated online platform",
+   "page": 3,
+   "text": "Registration will be undertaken through a dedicated online platform, and FIFA will centralise the process by sending registration links via email to clubs, inviting them to enrol in the Programme. To ensure that the process runs smoothly and to involve the stakeholders who are most closely connected to the player registration process, the contact details of the main FIFA Transfer"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "2.a",
+   "title": "a. Registration through a dedicated online platform",
+   "page": 4,
+   "text": "Matching System (TMS) manager from Member Associations and clubs will be used (where applicable). For clubs without active TMS users, the general email address connected with their FIFA Connect ID will be used instead. The registration email s inviting clubs to enrol on the platform will be dispatched this month, and will contain the application form, the conditions of which must be accepted by each club wishing to register for and participate in the Programme. Whilst the registration invitation will be sent to the contact details of the main TMS manager of the relevant club, the online platform will require the club to provide both the name of the TMS manager and the name of an individual who holds an executive position at the club when accepting the application form. Any clubs that have not received a registration email by the end of June or that experience any technical difficulties are kindly asked to send an email to the dedicated support address at support.club.benefits@fifa.org."
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "2.b",
+   "title": "b. Process for validating the release of players for the FIFA World Cup 2026 Qualifiers",
+   "page": 4,
+   "text": "Following the club’s acceptance of the application form and successful registration, the online platform will present the club with a preliminary list of players that they released throughout the FIFA World Cup 2026 Qualifiers, compiled by FIFA. To ensure the highest degree of accuracy, this list has been prepared using data from both the FIFA TMS and national registration systems. To ensure that the benefits are distributed to the correct clubs, clubs and Member Associations will be asked to validate their preliminary release information in the following chronological order: I. Clubs First, from June, clubs will need to review which players have been assigned to the m. Clubs will also have the opportunity to identify and claim any other players that they may have released for a FIFA World Cup 2026 qualifier, but who have not been assigned to them. For the avoidance of doubt, clubs will not be able to view the entries that other clubs are making on the platform. Any action taken by clubs is indicative only, with FIFA undertaking the final review. Clubs will have until 10 September 2026 to complete this review."
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "2.b",
+   "title": "b. Process for validating the release of players for the FIFA World Cup 2026 Qualifiers",
+   "page": 5,
+   "text": "II. Member Associations Second, and only once the clubs have completed their review of the preliminary list, Member Associations will have the opportunity to review the data associated with their national-team players for the FIFA World Cup 2026 Qualifiers. Member Associations may only review potential conflicts where one or more club (s) has claimed the registration of one of their national-team players involved in a FIFA World Cup 2026 qualif ier. Any action taken by Member Associations is indicative only, with FIFA undertaking the final review. Member Associations will have the opportunity to review the data from 11 September until 31October 2026. III. FIFA review Finally, and only once the clubs and Member Associations have had the opportunity to review their respective release lists, the FIFA administration will undertake a final review. In the event of any doubt or ambiguity regarding the release lists, including any unusual, specific or special cases, FIFA will decide on the allocation on a case-by-case basis and its decision will be final. The exact per-day amounts for each eligible club releasing players for the FIFA World Cup 2026 final competition will be calculated after the completion of the final competition, based on the actual participation of players. No action will be required from clubs to review players released for the final competition."
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "3",
+   "title": "3. Payment process",
+   "page": 5,
+   "text": "Once the calculation process has been completed by FIFA, the Programme payments (FIFA World Cup 2026 Qualifiers and final competition combined) will be processed following the conclusion of the FIFA World Cup 2026 and distributed by FIFA through the Member Associations of the eligible clubs, in principle by the end of 2026. As in previous editions of the Programme, the amounts due to eligible clubs will be transferred to the bank account of the relevant Member Association gross, subject to the deduction of any applicable taxes. The relevant Member Associations will then be responsible for redistributing such amounts to their respective clubs in accordance with the detailed breakdown provided by FIFA. Such amounts shall be passed onto the clubs in full, without any set-off and gross, subject"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "3",
+   "title": "3. Payment process",
+   "page": 6,
+   "text": "to the deduction of any applicable taxes. The amounts should be redistributed immediately, without any undue delay. For the avoidance of doubt, the breakdown of the expected entitlements under the new system and distribution model, as outlined above, is illustrative only. FIFA will calculate the final entitlement for all eligible clubs following the completion of the final competition and will communicate this to each eligible club via email. For clarity, the amounts to be paid under the Programme are solely for the benefit of eligible clubs. Neither the Member Associations nor the players who were released shall have any right of title to these amounts. The process described above and the amounts to be paid under the Programme are without prejudice to any compensation to which clubs may be entitled or which they may have received as training rewards in accordance with any FIFA regulations, in particular the FIFA Regulations on the Status and Transfer of Players and the FIFA Clearing House Regulations. If you have any questions, please do not hesitate to contact Ornella Desirée Bellia, Director of Professional Football Relations & Development, at club.benefits@fifa.org. We thank you for your valuable cooperation in this matter and kindly ask you to inform the relevant clubs about the content s of this circular. Yours faithfully, FÉDÉRATION INTERNATIONALE DE FOOTBALL ASSOCIATION"
+  },
+  {
+   "doc": "fifa-circ-1965",
+   "no": "3",
+   "title": "3. Payment process",
+   "page": 6,
+   "text": "Mattias Grafström Secretary General cc:- FIFA Council- Confederations- European Football Clubs- FIFPRO- World Leagues Association- Men’s National Team Competition s Committee"
+  }
+ ]
 }
