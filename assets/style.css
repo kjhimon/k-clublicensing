@@ -249,7 +249,7 @@ details.group > .group-body { padding: 0 16px 16px; }
 .faq-item > summary:hover { background: var(--surface-2); }
 .faq-item > summary .q { color: var(--red); font-weight: 800; flex-shrink: 0; white-space: nowrap; }
 .faq-item[open] { border-color: var(--navy); }
-.faq-body { padding: 2px 16px 16px 44px; border-top: 1px solid var(--line); background: #f3f4f7; border-radius: 0 0 var(--radius) var(--radius); }   /* 답변(A) 부분은 연한 회색으로 질문과 구분 */
+.faq-body { padding: 2px 16px 16px 44px; border-top: 1px solid var(--line); background: #e8ebf0; border-radius: 0 0 var(--radius) var(--radius); }   /* 답변(A) 부분은 연한 회색으로 질문과 구분 */
 .faq-body .label { font-size: .78rem; font-weight: 800; color: var(--ink-3); margin-top: 14px; display: block; letter-spacing: .04em; }
 .faq-body .conclusion { font-weight: 700; }
 .ask-box { text-align: center; }
